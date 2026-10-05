@@ -1,0 +1,62 @@
+# SciFig Scientific Figure Skill
+
+[English](README.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
+
+Un flusso leggero per figure scientifiche negli agenti compatibili con SKILL.md, tra cui Codex e Claude Code. Definisci l’obiettivo, struttura la figura, prepara un prompt e genera una bozza con uno strumento per immagini disponibile.
+
+Struttura una figura e prepara i prompt in un agente. La generazione usa il suo strumento per immagini o l’API configurata; questo Skill non chiama un’API SciFig.
+
+## Installa nel tuo agente
+
+Chiedi al tuo agente di installare questo repository oppure usa il comando seguente. Riavvialo dopo l’installazione. Se il comando non è disponibile, verifica il metodo supportato dal tuo agente.
+
+```bash
+npx -y skills@latest add lilingm963/scifig-ai-scientific-figure-skill --skill scifig-scientific-figure --agent codex --global
+```
+
+## Usa lo Skill
+
+Richiedi esplicitamente scifig-scientific-figure. Specifica scopo, proporzioni, etichette, vincoli delle fonti e stile. Verifica una figura alla volta, preservando valori e unità. Senza strumento per immagini o API configurata, prepara il prompt e continua su SciFig.
+
+[Prova tre esempi](https://github.com/lilingm963/SciFig-AI/blob/main/examples/README.it.md)
+
+![SciFig](assets/examples/sketch-to-figure-workflow.webp)
+
+## Limiti di generazione ed esportazione
+
+Questo Skill prepara prompt e bozze raster; non produce direttamente SVG o PPTX modificabili, non autentica un account SciFig e non chiama un’API SciFig. Modifica ed esportazione sulla piattaforma sono flussi separati. La verifica scientifica resta responsabilità dell’utente.
+
+## Tre spazi di lavoro
+
+### Illustration
+
+Trasforma descrizioni e riferimenti in illustrazioni scientifiche, poi perfeziona il risultato con gli strumenti di modifica disponibili.
+
+### DataChart
+
+Crea grafici da dati tabellari e curane la presentazione. Verifica valori, unità, assi e legende rispetto ai dati originali.
+
+### FlowChart
+
+Visualizza processi di ricerca e flussi strutturati, poi modifica nodi e relazioni nell’editor.
+
+```bash
+python3 scripts/build_figure_prompt.py --topic "Synthetic teaching workflow" --flow "input -> check -> review" --ratio 16:9 --keep "Synthetic"
+```
+
+[SKILL.md](skills/scifig-scientific-figure/SKILL.md)
+
+Prima di condividere, verifica il significato scientifico, le etichette e le fonti. Le opzioni di modifica ed esportazione dipendono dallo spazio e dal flusso di lavoro; i tutorial mostrano esempi concreti.
+
+## Risorse pubbliche
+
+- [SciFig](https://scifig.ai/it/?ref=github-skill)
+- [Modelli per poster e presentazioni](https://github.com/scifig-ai/scientific-poster-and-presentation-templates)
+- [Raccolta multimediale ufficiale](https://github.com/lilingm963/SciFig-AI/blob/main/docs/media-library.it.md)
+- [GitHub](https://github.com/lilingm963/SciFig-AI)
+
+## Licenze e utilizzo
+
+Il codice e la documentazione dello Skill sono sotto licenza MIT. Materiali e modelli SciFig mantengono condizioni proprie; la licenza MIT dello Skill non si estende a queste risorse.
+
+[MIT](LICENSE)

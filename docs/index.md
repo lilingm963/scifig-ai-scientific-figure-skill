@@ -1,48 +1,62 @@
 # SciFig Scientific Figure Skill
 
-The **SciFig Scientific Figure Skill** is an open-source skill for [Codex, Claude Code, and AI agents](https://scifig.ai/?ref=readthedocs "SciFig — AI scientific figure generator") that turns research ideas, paper methods, and grant roadmaps into **publication-ready scientific figures**. It is powered by [SciFig](https://scifig.ai/?ref=readthedocs "SciFig website") — an AI scientific illustrator built for scientific accuracy and editability.
+[English](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.md) · [中文](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.zh.md) · [Français](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.fr.md) · [Español](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.es.md) · [Italiano](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.it.md) · [Deutsch](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.de.md) · [日本語](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.ja.md) · [한국어](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.ko.md)
 
-## What it does
+A lightweight scientific-figure workflow for agents that support SKILL.md, including Codex and Claude Code. Understand the research goal, structure the figure, prepare a prompt and generate a draft with an available image tool.
 
-Describe a mechanism, paste a method section, or hand it a sketch, and the skill produces a clean, accurate, journal-ready figure where **every text label stays editable**. Unlike general-purpose image generators that hallucinate anatomy and scramble labels, SciFig is tuned for **scientific accuracy**, so the figure is one you can defend in peer review.
+Structure a figure and prepare prompts in an agent. Generation uses the agent’s available image tool or your configured image API; this Skill does not call a SciFig API.
 
-## Input modes
+## Install in your agent
 
-The skill maps to SciFig's seven tools:
+Ask your agent to install this repository, or use the command below. Restart the agent after installation. Check your agent’s supported installation method if this command is unavailable.
 
-- [Text to Figure](https://scifig.ai/app/text-to-figure?ref=readthedocs "SciFig Text to Figure") — describe a mechanism or workflow in plain language
-- [Sketch to Figure](https://scifig.ai/app/sketch-to-figure?ref=readthedocs "SciFig Sketch to Figure") — hand-drawn doodle to polished figure
-- [Photo to Figure](https://scifig.ai/app/photo-to-figure?ref=readthedocs "SciFig Photo to Figure") — lab or microscopy photo to clean schematic
-- [Reference to Figure](https://scifig.ai/app/reference-to-figure?ref=readthedocs "SciFig Reference to Figure") — an existing figure as a reference for your own variant
-- [PDF to Figure](https://scifig.ai/app/pdf-to-figure?ref=readthedocs "SciFig PDF to Figure") — a paper's method/results section to a visual figure
-- [Figure Enhancer](https://scifig.ai/app/figure-enhancer?ref=readthedocs "SciFig Figure Enhancer") — multimodal refine, restyle, upgrade
-- [Vector Canvas](https://scifig.ai/app/vector-canvas?ref=readthedocs "SciFig Vector Canvas") — convert any figure into a fully editable layered SVG
+```bash
+npx -y skills@latest add lilingm963/scifig-ai-scientific-figure-skill --skill scifig-scientific-figure --agent codex --global
+```
 
-## Built for publication
+## Use the Skill
 
-- **Every label editable** after generation — no re-prompting
-- **Editable PPTX** export with text layers intact
-- **Layered SVG** vectors — Illustrator, Inkscape, PowerPoint compatible
-- **8K PNG / JPG** with AI super-resolution for journal print sizes
+Ask explicitly for scifig-scientific-figure. Provide the purpose, aspect ratio, labels, source constraints and visual style. Review one figure at a time; preserve source values and units. Without an image tool or configured API, prepare the prompt and continue on SciFig.
 
-## Get started
+[Try three examples](https://github.com/lilingm963/SciFig-AI/blob/main/examples/https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/README.md)
 
-Visit [scifig.ai](https://scifig.ai/?ref=readthedocs "Open SciFig"), sign up free (no credit card), and get free daily credits — 50/day on the free plan, 100/day on paid plans. Browse hundreds of examples in the [SciFig Inspiration Gallery](https://scifig.ai/inspiration?ref=readthedocs "SciFig inspiration gallery"), explore the [AI models](https://scifig.ai/models?ref=readthedocs "SciFig AI models"), or read the [blog](https://scifig.ai/blog?ref=readthedocs "SciFig blog") and [pricing](https://scifig.ai/pricing?ref=readthedocs "SciFig pricing").
+![SciFig](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/raw/main/assets/examples/sketch-to-figure-workflow.webp)
 
-## Frequently asked questions
+## Generation and export boundaries
 
-### What is SciFig?
+This Skill prepares prompts and raster drafts; it does not itself produce editable SVG or PPTX, authenticate a SciFig account or invoke a SciFig API. Platform editing and export are separate workflows. Scientific review remains your responsibility.
 
-[SciFig](https://scifig.ai/?ref=readthedocs "SciFig") is an AI scientific illustrator that turns text, sketches, references, PDFs, and photos into publication-ready scientific figures, with every label editable after generation.
+## Three workspaces
 
-### Is it free?
+### Illustration
 
-Yes — sign up free with no credit card and get free daily credits to start generating figures.
+Turn descriptions and reference material into scientific illustrations, then refine the result with the available editing tools.
 
-### Can I export editable figures?
+### DataChart
 
-Yes — export to editable PPTX, layered SVG (Illustrator/Inkscape/PowerPoint), and 8K PNG/JPG for journal print sizes.
+Build charts and graphs from tabular inputs and refine their presentation. Check values, units, axes and legends against your source data.
 
----
+### FlowChart
 
-Source: [GitHub repository](https://github.com/lilingm963/scifig-ai-scientific-figure-skill "SciFig skill on GitHub") · Powered by [SciFig — scifig.ai](https://scifig.ai/?ref=readthedocs "SciFig")
+Visualize research processes and structured workflows, then adjust nodes and relationships in the editor.
+
+```bash
+python3 scripts/build_figure_prompt.py --topic "Synthetic teaching workflow" --flow "input -> check -> review" --ratio 16:9 --keep "Synthetic"
+```
+
+[SKILL.md](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/skills/scifig-scientific-figure/SKILL.md)
+
+Review scientific meaning, labels and sources before sharing. Editing and export options depend on the workspace and workflow; the tutorials show specific examples.
+
+## Public resources
+
+- [SciFig](https://scifig.ai/?ref=github-skill)
+- [Poster and presentation templates](https://github.com/scifig-ai/scientific-poster-and-presentation-templates)
+- [Official media library](https://github.com/lilingm963/SciFig-AI/blob/main/docs/media-library.md)
+- [GitHub](https://github.com/lilingm963/SciFig-AI)
+
+## Licenses and usage
+
+The Skill code and documentation are MIT licensed. SciFig media and templates retain their own usage terms; the Skill’s MIT license does not extend to those resources.
+
+[MIT](https://github.com/lilingm963/scifig-ai-scientific-figure-skill/blob/main/LICENSE)
