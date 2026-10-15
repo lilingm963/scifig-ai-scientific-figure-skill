@@ -60,3 +60,12 @@ Prüfen Sie vor dem Teilen die wissenschaftliche Bedeutung, Beschriftungen und Q
 Code und Dokumentation des Skills stehen unter der MIT-Lizenz. SciFig-Medien und -Vorlagen behalten eigene Nutzungsbedingungen; die MIT-Lizenz des Skills gilt nicht für diese Ressourcen.
 
 [MIT](LICENSE)
+
+## SciFig mit Code und KI-Assistenten nutzen
+
+Binden Sie die Arbeitsbereiche Illustrationen, Datendiagramme und Flussdiagramme über die öffentliche API und den Remote-MCP-Server in Ihre Forschung ein. Nutzen Sie für die Erstellung, Bearbeitung und den Export dasselbe SciFig-Konto und Credit-Guthaben.
+
+- [Offizielles Plugin entdecken](https://github.com/lilingm963/scifig-plugins)
+- [Überblick über API und MCP](https://scifig.ai/de/developers)
+- [MCP-Installationsanleitung](https://scifig.ai/de/developers/mcp/install.md)
+- [API-Referenz](https://scifig.ai/de/docs/api)

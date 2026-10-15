@@ -60,3 +60,12 @@ python3 scripts/build_figure_prompt.py --topic "Synthetic teaching workflow" --f
 Skill 代码和文档采用 MIT 许可。SciFig 素材和模板保留各自的使用条款，Skill 的 MIT 许可不延伸至这些资源。
 
 [MIT](LICENSE)
+
+## 通过代码和 AI 助手使用 SciFig
+
+通过公开 API 和远程 MCP 服务器，将科研插图、数据图表和流程图三个工作台接入研究流程。使用同一个 SciFig 账号和积分余额完成生成、编辑和导出。
+
+- [探索官方插件](https://github.com/lilingm963/scifig-plugins)
+- [API 与 MCP 概览](https://scifig.ai/zh/developers)
+- [MCP 安装指南](https://scifig.ai/zh/developers/mcp/install.md)
+- [API 参考文档](https://scifig.ai/zh/docs/api)

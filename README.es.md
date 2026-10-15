@@ -60,3 +60,12 @@ Revisa el significado científico, las etiquetas y las fuentes antes de comparti
 El código y la documentación del Skill tienen licencia MIT. Los materiales y las plantillas de SciFig conservan sus propios términos; la licencia MIT del Skill no se aplica a ellos.
 
 [MIT](LICENSE)
+
+## Usa SciFig con código y asistentes de IA
+
+Integra los espacios Ilustraciones, Gráficos y Diagramas de flujo en tu trabajo de investigación mediante la API pública y el servidor MCP remoto. Genera, edita y exporta con la misma cuenta de SciFig y el mismo saldo de créditos.
+
+- [Explorar el plugin oficial](https://github.com/lilingm963/scifig-plugins)
+- [Introducción a la API y MCP](https://scifig.ai/es/developers)
+- [Guía de instalación de MCP](https://scifig.ai/es/developers/mcp/install.md)
+- [Referencia de la API](https://scifig.ai/es/docs/api)

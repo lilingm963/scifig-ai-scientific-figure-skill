@@ -60,3 +60,12 @@ Review scientific meaning, labels and sources before sharing. Editing and export
 The Skill code and documentation are MIT licensed. SciFig media and templates retain their own usage terms; the Skill’s MIT license does not extend to those resources.
 
 [MIT](LICENSE)
+
+## Use SciFig with code and AI assistants
+
+Bring Illustration, DataChart and FlowChart into your research workflow through the public API and remote MCP server. Generate, edit and export with the same SciFig account and credit balance.
+
+- [Explore the official plugin](https://github.com/lilingm963/scifig-plugins)
+- [API & MCP overview](https://scifig.ai/developers)
+- [MCP installation guide](https://scifig.ai/developers/mcp/install.md)
+- [API reference](https://scifig.ai/docs/api)

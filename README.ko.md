@@ -60,3 +60,12 @@ python3 scripts/build_figure_prompt.py --topic "Synthetic teaching workflow" --f
 Skill 코드와 문서는 MIT 라이선스를 따릅니다. SciFig 자료와 템플릿에는 각각의 사용 약관이 유지되며 Skill의 MIT 라이선스는 해당 리소스에 적용되지 않습니다.
 
 [MIT](LICENSE)
+
+## 코드와 AI 어시스턴트로 SciFig 사용하기
+
+공개 API와 원격 MCP 서버를 통해 과학 그림, 데이터 차트, 순서도 작업 공간을 연구 워크플로에 연결하세요. 동일한 SciFig 계정과 크레딧 잔액으로 생성, 편집, 내보내기를 할 수 있습니다.
+
+- [공식 플러그인 살펴보기](https://github.com/lilingm963/scifig-plugins)
+- [API 및 MCP 개요](https://scifig.ai/ko/developers)
+- [MCP 설치 가이드](https://scifig.ai/ko/developers/mcp/install.md)
+- [API 참조 문서](https://scifig.ai/ko/docs/api)

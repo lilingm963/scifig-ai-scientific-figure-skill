@@ -13,6 +13,8 @@ P=json.loads((ROOT/'content/platform-translations.json').read_text())
 REPO='https://github.com/lilingm963/scifig-ai-scientific-figure-skill'
 HUB='https://github.com/lilingm963/SciFig-AI'
 TEMPLATE='https://github.com/scifig-ai/scientific-poster-and-presentation-templates'
+PLUGIN='https://github.com/lilingm963/scifig-plugins'
+INTEGRATIONS=json.loads((ROOT/'content/integration-resources.json').read_text())
 def suffix(l):return '' if l=='en' else '.'+l
 def write(path,text):(ROOT/path).write_text(text.rstrip()+'\n')
 for l,t in T.items():
@@ -21,6 +23,8 @@ for l,t in T.items():
  for name,key in [('Illustration','illustration'),('DataChart','datachart'),('FlowChart','flowchart')]:text+=f'### {name}\n\n{p[key]}\n\n'
  text+=f'```bash\npython3 scripts/build_figure_prompt.py --topic "Synthetic teaching workflow" --flow "input -> check -> review" --ratio 16:9 --keep "Synthetic"\n```\n\n[SKILL.md](skills/scifig-scientific-figure/SKILL.md)\n\n'
  text+=p['review']+'\n\n'+f'## {p["resources"]}\n\n'+f'- [SciFig](https://scifig.ai/{"" if l=="en" else l+"/"}?ref=github-skill)\n- [{p["templates"]}]({TEMPLATE})\n- [{p["media"]}]({HUB}/blob/main/docs/media-library{suffix(l)}.md)\n- [GitHub]({HUB})\n\n'+f'## {p["license"]}\n\n{t["licenseBody"]}\n\n[MIT](LICENSE)\n'
+ integration=INTEGRATIONS[l];base='https://scifig.ai/'+('' if l=='en' else l+'/')
+ text+=f'\n## {integration["integrationTitle"]}\n\n{integration["integrationBody"]}\n\n'+f'- [{integration["pluginAction"]}]({PLUGIN})\n- [{integration["developersAction"]}]({base}developers)\n- [{integration["installAction"]}]({base}developers/mcp/install.md)\n- [{integration["apiAction"]}]({base}docs/api)\n'
  write('README'+suffix(l)+'.md',text)
  # ReadTheDocs keeps its published root and search verification file.
  doc=text.replace(f'README{suffix(l)}.md',f'{REPO}/blob/main/README{suffix(l)}.md')
