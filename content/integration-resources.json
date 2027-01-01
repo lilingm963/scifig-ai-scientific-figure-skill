@@ -11,7 +11,7 @@
   },
   "zh": {
     "integrationTitle": "通过代码和 AI 助手使用 SciFig",
-    "integrationBody": "通过公开 API 和远程 MCP 服务器，将科研插图、数据图表和流程图三个工作台接入研究流程。使用同一个 SciFig 账号和积分余额完成生成、编辑和导出。 官方插件提供七种工作流，涵盖免费检查连接、生成插图、修改指定版本、绘制数据图、制作流程图、导出文件和找回已有结果。",
+    "integrationBody": "通过公开 API 和远程 MCP 服务器，将科研插图、数据图表和流程图三个工作台接入研究流程。使用同一个 SciFig 账号和积分余额完成生成、编辑和导出。官方插件提供七种工作流，涵盖免费检查连接、生成插图、修改指定版本、绘制数据图、制作流程图、导出文件和找回已有结果。",
     "pluginTitle": "SciFig API 与 MCP 插件",
     "pluginBody": "将 AI 助手连接到 SciFig，创建科研插图、图表和可编辑的流程图，再通过你的 SciFig 账号完善并导出成果。",
     "pluginAction": "探索官方插件",
@@ -21,7 +21,7 @@
   },
   "fr": {
     "integrationTitle": "Utiliser SciFig avec du code et des assistants IA",
-    "integrationBody": "Intégrez les espaces Illustrations, Graphiques et Diagrammes de flux à votre travail de recherche grâce à l’API publique et au serveur MCP distant. Générez, modifiez et exportez avec le même compte SciFig et le même solde de crédits. Le plugin officiel propose sept fonctions pour vérifier la connexion sans dépenser de crédits, créer une illustration, modifier une version précise, tracer un graphique, créer un organigramme, exporter des fichiers ou retrouver un résultat.",
+    "integrationBody": "Intégrez les espaces Illustrations, Graphiques et Diagrammes de flux à votre travail de recherche grâce à l’API publique et au serveur MCP distant. Générez, modifiez et exportez avec le même compte SciFig et le même solde de crédits. Le plugin officiel propose sept fonctions pour vérifier la connexion sans dépenser de crédits, créer une illustration, modifier une version précise, tracer un graphique, créer un diagramme de flux, exporter des fichiers ou retrouver un résultat.",
     "pluginTitle": "Plugin API et MCP de SciFig",
     "pluginBody": "Connectez votre assistant IA à SciFig pour créer des illustrations scientifiques, des graphiques et des logigrammes modifiables, puis affinez et exportez les résultats avec votre compte SciFig.",
     "pluginAction": "Découvrir le plugin officiel",
@@ -61,7 +61,7 @@
   },
   "ja": {
     "integrationTitle": "コードや AI アシスタントから SciFig を使う",
-    "integrationBody": "公開 API とリモート MCP サーバーを通じて、科学イラスト、データグラフ、フローチャートの各ワークスペースを研究のワークフローに組み込めます。同じ SciFig アカウントとクレジット残高で生成・編集・エクスポートができます。 公式プラグインでは、クレジットを消費せずに接続を確認できます。ほかに、イラスト作成、指定した版の編集、データのグラフ化、フローチャート作成、ファイルの書き出し、作成済みの結果の取得に対応しています。",
+    "integrationBody": "公開 API とリモート MCP サーバーを通じて、科学イラスト、データグラフ、フローチャートの各ワークスペースを研究のワークフローに組み込めます。同じ SciFig アカウントとクレジット残高で生成・編集・エクスポートができます。公式プラグインでは、クレジットを消費せずに接続を確認できます。ほかに、イラスト作成、指定した版の編集、データのグラフ化、フローチャート作成、ファイルの書き出し、作成済みの結果の取得に対応しています。",
     "pluginTitle": "SciFig API・MCP プラグイン",
     "pluginBody": "AI アシスタントを SciFig に接続し、科学イラスト、グラフ、編集可能なフローチャートを作成。SciFig アカウントで仕上げの編集やエクスポートまで進められます。",
     "pluginAction": "公式プラグインを見る",
@@ -71,7 +71,7 @@
   },
   "ko": {
     "integrationTitle": "코드와 AI 어시스턴트로 SciFig 사용하기",
-    "integrationBody": "공개 API와 원격 MCP 서버를 통해 과학 그림, 데이터 차트, 순서도 작업 공간을 연구 워크플로에 연결하세요. 동일한 SciFig 계정과 크레딧 잔액으로 생성, 편집, 내보내기를 할 수 있습니다. 공식 플러그인에서는 크레딧을 쓰지 않고 연결을 확인할 수 있습니다. 삽화 제작, 특정 버전 편집, 데이터 시각화, 흐름도 작성, 파일 내보내기, 기존 결과 불러오기도 지원합니다.",
+    "integrationBody": "공개 API와 원격 MCP 서버를 통해 과학 그림, 데이터 차트, 순서도 작업 공간을 연구 워크플로에 연결하세요. 동일한 SciFig 계정과 크레딧 잔액으로 생성, 편집, 내보내기를 할 수 있습니다. 공식 플러그인에서는 크레딧을 쓰지 않고 연결을 확인할 수 있습니다. 과학 그림 제작, 특정 버전 편집, 데이터 시각화, 순서도 작성, 파일 내보내기, 기존 결과 불러오기도 지원합니다.",
     "pluginTitle": "SciFig API 및 MCP 플러그인",
     "pluginBody": "AI 어시스턴트를 SciFig에 연결해 과학 그림, 그래프, 편집 가능한 순서도를 만들고, SciFig 계정으로 결과를 다듬고 내보내세요.",
     "pluginAction": "공식 플러그인 살펴보기",
