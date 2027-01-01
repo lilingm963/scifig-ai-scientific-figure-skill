@@ -63,7 +63,7 @@ El código y la documentación del Skill tienen licencia MIT. Los materiales y l
 
 ## Usa SciFig con código y asistentes de IA
 
-Integra los espacios Ilustraciones, Gráficos y Diagramas de flujo en tu trabajo de investigación mediante la API pública y el servidor MCP remoto. Genera, edita y exporta con la misma cuenta de SciFig y el mismo saldo de créditos. El complemento oficial permite comprobar la conexión sin gastar créditos, crear ilustraciones, editar una versión concreta, representar datos, trazar diagramas de flujo, exportar archivos y recuperar resultados.
+Integra los espacios Ilustraciones, Gráficos y Diagramas de flujo en tu trabajo de investigación mediante la API pública y el servidor MCP remoto. Genera, edita y exporta con la misma cuenta de SciFig y el mismo saldo de créditos. El complemento oficial permite comprobar la conexión sin gastar créditos, crear ilustraciones, editar una versión concreta, representar datos, trazar diagramas de flujo, exportar archivos y recuperar resultados. También puedes crear ilustraciones a partir de bocetos, fotos o archivos PDF, mejorar una imagen o elegir una hoja de Excel para generar un gráfico. Puedes fijar un límite diario de créditos por conexión. Si la ilustración incluye un enlace al editor, ábrelo y confirma la versión que quieres añadir a tus proyectos.
 
 - [Explorar el plugin oficial](https://github.com/lilingm963/scifig-plugins)
 - [Introducción a la API y MCP](https://scifig.ai/es/developers)

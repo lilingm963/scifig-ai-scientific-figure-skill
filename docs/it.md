@@ -63,7 +63,7 @@ Il codice e la documentazione dello Skill sono sotto licenza MIT. Materiali e mo
 
 ## Usa SciFig con codice e assistenti IA
 
-Integra gli spazi Illustrazioni, Grafici e Diagrammi di flusso nel tuo lavoro di ricerca tramite l’API pubblica e il server MCP remoto. Genera, modifica ed esporta con lo stesso account SciFig e lo stesso saldo crediti. Il plugin ufficiale offre sette funzioni per verificare la connessione senza consumare crediti, creare illustrazioni, modificare una versione specifica, tracciare grafici, disegnare diagrammi di flusso, esportare file e recuperare risultati.
+Integra gli spazi Illustrazioni, Grafici e Diagrammi di flusso nel tuo lavoro di ricerca tramite l’API pubblica e il server MCP remoto. Genera, modifica ed esporta con lo stesso account SciFig e lo stesso saldo crediti. Il plugin ufficiale offre sette funzioni per verificare la connessione senza consumare crediti, creare illustrazioni, modificare una versione specifica, tracciare grafici, disegnare diagrammi di flusso, esportare file e recuperare risultati. Puoi anche partire da uno schizzo, una foto o un PDF, migliorare un’illustrazione o creare un grafico da un foglio Excel a scelta. Puoi impostare un limite giornaliero di crediti per ogni connessione. Se l’illustrazione include un link all’editor, aprilo e conferma l’aggiunta di questa versione ai tuoi progetti.
 
 - [Scopri il plugin ufficiale](https://github.com/lilingm963/scifig-plugins)
 - [Panoramica di API e MCP](https://scifig.ai/it/developers)
