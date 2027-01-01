@@ -17,6 +17,8 @@ session. It does not replace the full [SciFig](https://scifig.ai/?ref=github-ski
 platform — it is the agent-side entry point: understand the scientific goal,
 structure the figure, write a strong prompt, and generate a first draft.
 
+For account-based editing, data plots, flowcharts, export or job recovery, see the [seven official SciFig workflows](https://github.com/lilingm963/scifig-plugins#skills). This standalone skill does not install a connector. Do not send a draft to another service or spend SciFig credits without the user's instruction.
+
 ## When to use
 
 Trigger this skill when the user wants to create any of:

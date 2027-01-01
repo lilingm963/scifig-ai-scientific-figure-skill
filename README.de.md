@@ -63,7 +63,7 @@ Code und Dokumentation des Skills stehen unter der MIT-Lizenz. SciFig-Medien und
 
 ## SciFig mit Code und KI-Assistenten nutzen
 
-Binden Sie die Arbeitsbereiche Illustrationen, Datendiagramme und Flussdiagramme über die öffentliche API und den Remote-MCP-Server in Ihre Forschung ein. Nutzen Sie für die Erstellung, Bearbeitung und den Export dasselbe SciFig-Konto und Credit-Guthaben.
+Binden Sie die Arbeitsbereiche Illustrationen, Datendiagramme und Flussdiagramme über die öffentliche API und den Remote-MCP-Server in Ihre Forschung ein. Nutzen Sie für die Erstellung, Bearbeitung und den Export dasselbe SciFig-Konto und Credit-Guthaben. Mit dem offiziellen Plugin können Sie die Verbindung ohne Guthabenverbrauch prüfen, Illustrationen erstellen, eine bestimmte Version bearbeiten, Daten visualisieren, Flussdiagramme zeichnen, Dateien exportieren und Ergebnisse erneut abrufen.
 
 - [Offizielles Plugin entdecken](https://github.com/lilingm963/scifig-plugins)
 - [Überblick über API und MCP](https://scifig.ai/de/developers)

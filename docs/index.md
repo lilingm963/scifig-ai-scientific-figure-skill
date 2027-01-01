@@ -63,7 +63,7 @@ The Skill code and documentation are MIT licensed. SciFig media and templates re
 
 ## Use SciFig with code and AI assistants
 
-Bring Illustration, DataChart and FlowChart into your research workflow through the public API and remote MCP server. Generate, edit and export with the same SciFig account and credit balance.
+Bring Illustration, DataChart and FlowChart into your research workflow through the public API and remote MCP server. Generate, edit and export with the same SciFig account and credit balance. The official plugin includes seven workflows. Connect without spending credits, create an illustration, edit a selected version, plot data, draw a flowchart, export files or retrieve an existing result.
 
 - [Explore the official plugin](https://github.com/lilingm963/scifig-plugins)
 - [API & MCP overview](https://scifig.ai/developers)
